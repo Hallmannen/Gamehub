@@ -1,3 +1,4 @@
+<h1> Hallens Gamehub</h1>
 <div class="flex">
     
     <div>
