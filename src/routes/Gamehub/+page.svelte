@@ -33,7 +33,7 @@
   
 </div>
 
-<a href="/">Home</a>
+<a href="Menu">Home</a>
 
 <style>
 .flex{

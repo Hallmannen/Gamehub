@@ -20,7 +20,7 @@ v.object({
         if (!user || !verifyPassword(password, user.passwordHash)) {
         return { error: "fel användarnamn eller lösenord" };
         }
-        cookies.set('inloggning', 'a-value', { path: '/', httpOnly: true });
+        cookies.set("inloggning", "a-value", { path: "/", httpOnly: true });
         redirect(303, "/")
     },
     
