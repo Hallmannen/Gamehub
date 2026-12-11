@@ -7,14 +7,13 @@ import { login } from "../Inloggning/remote";
 import { hashPassword } from "#lib/server/password.ts";
 
 
-
-
 export const createAccount = form(
     v.object({
         username: v.pipe(v.string(), v.nonEmpty()),
         _password: v.pipe(v.string(),v.nonEmpty() , v.minLength(8, "minst 8 tecken")),
 
     }),
+    
     async ({ username, _password }, issue) => {
         const taken = await db.orm.public.User.where({ username }).first();
 
@@ -32,7 +31,6 @@ export const createAccount = form(
 
             redirect(303, "/");
         }
-
+        
     });
-
 

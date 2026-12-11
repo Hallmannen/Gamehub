@@ -4,10 +4,12 @@
 
 </script>
 <form {...login}>
-    <input {...login.fields.name.as ("text")}placeholder="Type Username" />
+    <input {...login.fields.username.as ("text")}placeholder="Type Username" />
     <input {...login.fields.password.as ("password")}placeholder="Type Password" />
     <button type="submit">login</button>
 </form>
-
+{#if login.result?.error}
+  <p>{login.result.error}</p>
+{/if}
 <a href="/">Home</a>
 <a href="Registrering">Create an account</a>

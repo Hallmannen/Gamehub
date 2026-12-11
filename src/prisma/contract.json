@@ -18,7 +18,7 @@
               "id": {
                 "nullable": false,
                 "type": {
-                  "codecId": "pg/int4@1",
+                  "codecId": "pg/text@1",
                   "kind": "scalar"
                 }
               },
@@ -66,12 +66,8 @@
             "User": {
               "columns": {
                 "id": {
-                  "codecId": "pg/int4@1",
-                  "dataType": "pg/int4",
-                  "default": {
-                    "expression": "autoincrement()",
-                    "kind": "function"
-                  },
+                  "codecId": "pg/text@1",
+                  "dataType": "pg/text",
                   "nullable": false
                 },
                 "passwordHash": {
@@ -106,7 +102,25 @@
         "kind": "postgres-schema"
       }
     },
-    "storageHash": "73adf0050b5577e00d814b532eb65d642429d4f4397a39039616da0324ab0eb4"
+    "storageHash": "e9f4980ab22d8a66db27d127336c26026c629b6d142c20d4a8591981b85de90d"
+  },
+  "execution": {
+    "executionHash": "6af348abd699e1b0a0e911a7d2da008ff3a1d475a3fb1b36540365f78ad570d0",
+    "mutations": {
+      "defaults": [
+        {
+          "onCreate": {
+            "id": "uuidv4",
+            "kind": "generator"
+          },
+          "ref": {
+            "entry": "User",
+            "field": "id",
+            "namespace": "public"
+          }
+        }
+      ]
+    }
   },
   "capabilities": {
     "postgres": {
