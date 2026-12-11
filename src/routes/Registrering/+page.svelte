@@ -11,4 +11,4 @@
 {/each}
 </form>
 <h3>Type at least 8 characters as password</h3>
-<a href="Menu">Home</a>
+<a href="/">Home</a>

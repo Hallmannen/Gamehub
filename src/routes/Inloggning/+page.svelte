@@ -12,5 +12,5 @@
   <p>{login.result.error}</p>
 {/if}
 
-<a href="Menu">Home</a>
+<a href="/">Home</a>
 <a href="Registrering">Create an account</a>
